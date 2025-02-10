@@ -1,5 +1,4 @@
 
-## Installation Instructions 
 ### Versions 1.5.0 and above
 
 -   Install Java17 JDK from amazon.
