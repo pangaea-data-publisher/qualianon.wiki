@@ -1,5 +1,5 @@
 # Wiki Pages
-- [[Main]]
+- [[Home]]
   - [[Installation Instructions]]
   - [[User Guide]]
     - [[Main Project Window]]
