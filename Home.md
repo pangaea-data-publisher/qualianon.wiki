@@ -1,1 +1,1 @@
-[https://github.com/pangaea-data-publisher/qualianon/wiki/Installation-Instructions](Installation instructions)
+[Installation instructions](https://github.com/pangaea-data-publisher/qualianon/wiki/Installation-Instructions)
