@@ -7,5 +7,6 @@
         -  [[File]]
            - [[Export Project]]  
            - [[Import Document]]
+           - [[Preferences]]
 
   
