@@ -1,6 +1,9 @@
-**Open Project:** Closes the current project and opens another project. \
-**[[Open Recent Project]]:** Shows a list of recent projects, click twice to select and open project \
-**Close Project:** Closes the current project and returns to the welcome screen. \
+**Open Project:** Closes the current project and opens another project. 
+
+**[[Open Recent Project]]:** Shows a list of recent projects, click twice to select and open project 
+
+**[[Export Project]]:** Exports project as 2 Zip folders anonymized and id. 
+
 **Save File:** Saves changes to the currently displayed document. \
 Save All Files: Saves changes to all documents in the project. \
 Import Document: Import one or multiple documents into the project. \
