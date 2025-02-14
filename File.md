@@ -11,5 +11,7 @@
 
 **[[Import Document]]**: Import one or multiple **.docx** documents into the project. 
 
+**[[Preferences]]:** Preferences for Import and Export of documents. 
+
 
 
