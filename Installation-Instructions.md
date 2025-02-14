@@ -16,7 +16,7 @@
         .
 -   Place your .jar file to some folder with unrestricted system
     permissions. E.g.
-    *C:\\Users\\`<YourUsername>`{=html}\\Documents\\Qualianon*.
+    *C:\\Users\\`<YourUsername>`\\Documents\\Qualianon*.
     Optionally create Desktop shortcut
 
 ### Versions below 1.5.0
@@ -26,7 +26,7 @@
     repo](https://github.com/pangaea-data-publisher/qualianon/releases)
 -   Place your .jar file to some folder with unrestricted system
     permissions. E.g.
-    *C:\\Users\\`<YourUsername>`{=html}\\Documents\\Qualianon*.
+    *C:\\Users\\`<YourUsername>`\\Documents\\Qualianon*.
     Optionally create Desktop shortcut
 
 ## Java-related Questions 
@@ -41,9 +41,10 @@ system can understand.
 ### Why was Java8 updated to Java17 
 Qualianon from versions 1.5.0 and higher is powered by Java17 instead of
 Java8. This update enhances security, performance and provides access to
-the latest and therefore more secure versions of java libraries. ===
-Versions \<1.5.0 and versions \>= 1.5.0 on one system === To be able to
-use versions for Java8(v\<1.5.0) and Java17 (v\>=1.5.0)
+the latest and therefore more secure versions of java libraries. 
+
+### Versions \<1.5.0 and versions \>= 1.5.0 on one system
+To be able to use versions for Java8(v\<1.5.0) and Java17 (v\>=1.5.0)
 
 -   Both[Java17](https://corretto.aws/downloads/latest/amazon-corretto-17-x64-windows-jdk.msi)
     and [Java8](https://www.java.com/en/download/) JDKs should be
