@@ -2,7 +2,7 @@
 
 **[[Open Recent Project]]:** Shows a list of recent projects, click twice to select and open project 
 
-**[[Export Project (v. 1.5.2+)]]:** Exports project as 2 Zip folders anonymized and id. 
+**[[Export Project (v. 1.5.2+)]]:** Exports project as 2 Zip folders - anonymized and id. 
 
 **Save File:** Saves changes to the currently displayed document. \
 Save All Files: Saves changes to all documents in the project. \
