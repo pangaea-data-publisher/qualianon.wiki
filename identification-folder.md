@@ -4,7 +4,7 @@ Contains
 
 **[anonymized_document_name]_markers.xlsx**  contains [[replacement]]s - entities to be anonymized and their relation to occurrences - [[markers]] 
 
-Each marker occurence of entity (Person in this case) in text has distinct ID
+[[Markers]] have distinct IDs
 
 <img width="784" alt="image" src="https://github.com/user-attachments/assets/56a66a54-0021-4464-a305-2a980b0d5716" />
 
