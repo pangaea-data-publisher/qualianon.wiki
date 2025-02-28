@@ -3,8 +3,7 @@
 Use this functionality for export of the whole project, e.g. for archiving purposes you can use [[project export| Export Project]].
 For export of single documents look for [[document export]]. 
 
-While the whole project consists of following folders:
-
+In general Qualianon project consists of [various folders|Project Structure]
 
 <img width="786" alt="image" src="https://github.com/user-attachments/assets/8aee3a96-f363-4241-bdbc-ba6cfccc3662" />
 
