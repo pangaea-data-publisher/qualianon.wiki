@@ -1,4 +1,4 @@
-Contains one or several folders with **exported documents**. 
+Contains folders with **exported documents**. 
 
 Each folder represent one export occurrence Edit-> New Export
 
