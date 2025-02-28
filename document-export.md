@@ -3,6 +3,12 @@ Document export is used to export single documents in projects [[exports folder]
 
  whereas for export of the whole project e.g. for archiving purposes you can use [[project export| Export Project]].
 
+Following document properties are modified during document export:
+* Name - [export] is added to the original name of the document. 
+* [[markers]] are replaced with label, person characteristics in this case 
+
+For example
+
 <img width="742" alt="image" src="https://github.com/user-attachments/assets/bf0731bb-953a-4cc9-8f00-1c5f3c91a8b1" />
 
 Original document with marked Alexandra [[replacement]] for comparison
