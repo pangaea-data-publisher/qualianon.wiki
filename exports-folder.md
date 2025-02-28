@@ -1,4 +1,5 @@
-Contains folders with **exported documents**. Do not cofuse document export with [[project export| Export Project]]
+Contains folders with **exported documents**.
+Document export is used to export single documents, whereas for export of the whole project e.g. for archiving purposes you can use [[project export| Export Project]].
 
 Each folder represent one document export occurrence Edit-> New Export
 
