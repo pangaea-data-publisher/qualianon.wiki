@@ -7,7 +7,6 @@
        - [[categories folder]]
        - [[exports folder]]
        - [[identification folder]]
-       - [[backup]]
     - [[Main Project Window]]
       - [[Window Menu]]
         -  [[File]]
