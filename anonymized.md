@@ -1,3 +1,10 @@
 Anonymized files. 
 
-Each marked word or phrase is replaced by an identifier, e.g. [M:76ec5e26-a314-40ad-9a0e-566e4273b613:].
+E.g. original 
+
+<img width="594" alt="image" src="https://github.com/user-attachments/assets/0946e441-4066-4ced-9386-632d103a832d" />
+
+VS two names replaced 
+
+<img width="581" alt="image" src="https://github.com/user-attachments/assets/0970f1f8-0120-4053-a363-24387eb4bcce" />
+
