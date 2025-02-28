@@ -39,7 +39,7 @@ instructions to the language your particular process and operation
 system can understand.
 
 ### Why was Java8 updated to Java17 
-Qualianon from versions 1.5.0 and higher is powered by Java17 instead of
+Qualianon from versions 1.5.0 and higher relies on Java17 instead of
 Java8. This update enhances security, performance and provides access to
 the latest and therefore more secure versions of java libraries. 
 
