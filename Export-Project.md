@@ -1,5 +1,8 @@
 ## Functionality available in v.1.5.2+
 
+Use this functionality for export of the whole project, e.g. for archiving purposes you can use [[project export| Export Project]].
+For export of single documents look for [[document export]]
+
 <img width="786" alt="image" src="https://github.com/user-attachments/assets/8aee3a96-f363-4241-bdbc-ba6cfccc3662" />
 
 
