@@ -40,4 +40,17 @@ Select folder where 2 Zips will be saved. The names of Zips are created automati
 
 <img width="786" alt="image" src="https://github.com/user-attachments/assets/8aee3a96-f363-4241-bdbc-ba6cfccc3662" />
 
+## After Project Export
+In case you want to get additional data from exported anonymized project, combine contents of 2 Zips in one folder:
+Project folder:
+- anonymized
+- categories
+- identification
+
+<img width="203" alt="image" src="https://github.com/user-attachments/assets/e155ea35-ba63-4c53-b70c-bfd38954b813" />
+
+Open the project folder in Qualianon "Open Project".
+
+Now you can use the project as usual, e.g. create [[export documents|]]. 
+
 
