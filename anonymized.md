@@ -8,4 +8,4 @@ VS two names replaced
 
 <img width="581" alt="image" src="https://github.com/user-attachments/assets/0970f1f8-0120-4053-a363-24387eb4bcce" />
 
-The difference in text formatting (linebreaks) happens during import process and can be controlled here [[]]
+The difference in text formatting (linebreaks) happens during import process and can be controlled here [[Preferences]]
