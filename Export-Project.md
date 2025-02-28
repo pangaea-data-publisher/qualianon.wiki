@@ -51,6 +51,6 @@ Project folder:
 
 Open the project folder in Qualianon "Open Project".
 
-Now you can use the project as usual, e.g. create [[export documents|]]. 
+Now you can use the project as usual, e.g. create [[export documents|document export]]. 
 
 
