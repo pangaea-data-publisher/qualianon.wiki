@@ -1,5 +1,5 @@
 
-Document export is used to export single documents,
+Document export is used to export single documents in projects [[exports folder]],
 
  whereas for export of the whole project e.g. for archiving purposes you can use [[project export| Export Project]].
 
