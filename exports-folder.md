@@ -2,7 +2,7 @@ Contains one or several folders with exported documents.
 
 Each folder represent one export occurrence Edit-> New Export
 
-In the example below there 2 export occurrences - 02.07 and 17.07
+Example below  contains 2 export occurrences - 02.07 and 17.07
 
 <img width="389" alt="image" src="https://github.com/user-attachments/assets/b0e54446-be4b-413e-ae7d-2c5232332577" />
 
