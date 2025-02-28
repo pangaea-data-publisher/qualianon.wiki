@@ -3,6 +3,8 @@
 Use this functionality for export of the whole project, e.g. for archiving purposes you can use [[project export| Export Project]].
 For export of single documents look for [[document export]]. 
 
+## What is Project Export
+
 In general Qualianon project consists of [[various folders|Project Structure]]. 
 Only the essential information(folders) is exported in project export:
 * [[anonymized|anonymized folder]]
@@ -12,7 +14,9 @@ Only the essential information(folders) is exported in project export:
 These folders are essential, because they allow to generate the rest of folders like [[exports|exports folder]]. Edit-> New Export
 
 Essential project folders are separated in 2 Zip archives during project export:
-- .
+
+<img width="462" alt="image" src="https://github.com/user-attachments/assets/00f4b2f1-f5e2-46ba-b11b-f3a6615703e2" />
+
     - TestProject_anonymized.zip
         - anonymized
         - categories
@@ -28,20 +32,8 @@ System folders (backup, trash) potentially containing not-anonymized data are no
 
 <img width="786" alt="image" src="https://github.com/user-attachments/assets/8aee3a96-f363-4241-bdbc-ba6cfccc3662" />
 
+## How to use Project Export
 
 <img width="462" alt="image" src="https://github.com/user-attachments/assets/00f4b2f1-f5e2-46ba-b11b-f3a6615703e2" />
-
-
-Content of Zip folders
-
-- .
-    - TestProject_anonymized
-        - anonymized
-        - categories
-    - TestProject_id
-        - identification
-
-
-
 
 
