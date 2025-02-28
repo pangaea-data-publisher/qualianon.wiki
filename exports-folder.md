@@ -13,4 +13,5 @@ Following document properties are modified during document export:
 * Name - [export] is added to the original name of the document. 
 * [[markers]] are replaced with label, person characteristics in this case 
 
-<img width="743" alt="image" src="https://github.com/user-attachments/assets/7980fd76-f25c-4981-b318-6aeef85a359b" />
+<img width="742" alt="image" src="https://github.com/user-attachments/assets/bf0731bb-953a-4cc9-8f00-1c5f3c91a8b1" />
+
