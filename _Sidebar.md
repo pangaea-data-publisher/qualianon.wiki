@@ -2,6 +2,7 @@
 - [[Home]]
   - [[Installation Instructions]]
   - [[User Guide]]
+    - [[Project Structure]]
     - [[Main Project Window]]
       - [[Window Menu]]
         -  [[File]]
