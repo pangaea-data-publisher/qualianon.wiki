@@ -30,10 +30,14 @@ without the contents of [[identification folder]].
 
 System folders (backup, trash) potentially containing not-anonymized data are not exported.  
 
-<img width="786" alt="image" src="https://github.com/user-attachments/assets/8aee3a96-f363-4241-bdbc-ba6cfccc3662" />
-
 ## How to use Project Export
 
-<img width="462" alt="image" src="https://github.com/user-attachments/assets/00f4b2f1-f5e2-46ba-b11b-f3a6615703e2" />
+File-> Export Project 
+
+<img width="222" alt="image" src="https://github.com/user-attachments/assets/43a964a6-3f0a-43fe-b022-8f6dfce1b6b2" />
+
+Select folder where 2 Zips will be saved. The names of Zips are created automatically. 
+
+<img width="786" alt="image" src="https://github.com/user-attachments/assets/8aee3a96-f363-4241-bdbc-ba6cfccc3662" />
 
 
