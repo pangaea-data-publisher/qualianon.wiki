@@ -1,6 +1,6 @@
-Contains folders with **exported documents**. 
+Contains folders with **exported documents**. Do not cofuse document export with [[project export]]
 
-Each folder represent one export occurrence Edit-> New Export
+Each folder represent one document export occurrence Edit-> New Export
 
 Example below  contains 2 export occurrences - 02.07 and 17.07
 
