@@ -1,3 +1,5 @@
+
+Document export is used to export single documents, whereas for export of the whole project e.g. for archiving purposes you can use [[project export| Export Project]].
 <img width="742" alt="image" src="https://github.com/user-attachments/assets/bf0731bb-953a-4cc9-8f00-1c5f3c91a8b1" />
 
 Original document with marked Alexandra [[replacement]] for comparison
