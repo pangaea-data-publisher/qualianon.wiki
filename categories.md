@@ -11,4 +11,5 @@ E.g.
 
 When a part of text which should be anonymized selected the category can be selected and used e.g like 
 
-<img width="580" alt="image" src="https://github.com/user-attachments/assets/5d96e66d-ea94-4f90-a672-bd7db63ecf6a" />
+<img width="574" alt="image" src="https://github.com/user-attachments/assets/3596646c-5d7a-4876-ad77-a61f84f9cb05" />
+
