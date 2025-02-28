@@ -1,6 +1,6 @@
 ## Functionality available in v.1.5.2+
 
-Use this functionality for export of the whole project, e.g. for archiving purposes you can use [[project export| Export Project]].
+Use this functionality for export of the whole project, e.g. for archiving purposes.
 For export of single documents look for [[document export]]. 
 
 ## What is Project Export
