@@ -15,7 +15,7 @@ Following document properties are modified during document export:
 
 <img width="742" alt="image" src="https://github.com/user-attachments/assets/bf0731bb-953a-4cc9-8f00-1c5f3c91a8b1" />
 
-Original document with marked [[replacements]] for comparison
+Original document with marked Alexandra [[replacement]] for comparison
 <img width="734" alt="image" src="https://github.com/user-attachments/assets/ea8baf01-28c9-446f-a0b9-8a48d5a5b296" />
 
 
