@@ -1,4 +1,4 @@
-Contains folders with **exported documents**. Do not cofuse document export with [[project export]]
+Contains folders with **exported documents**. Do not cofuse document export with [[project export| Export Project]]
 
 Each folder represent one document export occurrence Edit-> New Export
 
