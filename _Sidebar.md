@@ -1,6 +1,7 @@
 # Wiki Pages
 - [[Home]]
   - [[Installation Instructions]]
+    - [[System Requirements]]
   - [[User Guide]]
     - [[Project Structure]]
        - [[anonymized folder]]
