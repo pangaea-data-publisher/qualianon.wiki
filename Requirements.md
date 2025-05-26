@@ -1,6 +1,7 @@
-For comfortable processing of large projects in Qualianon, >100 Interview files following system is recommended.
+For comfortable processing of large( >100 Interview files) projects in Qualianon following system is recommended.
 
 Recommended system requirements:
 
-RAM: 16 GB
-CPU: 2.0 GHz dual-core processor or better
+`RAM: 16 GB`
+
+`CPU: 2.0 GHz dual-core processor or better`
