@@ -4,4 +4,4 @@ Recommended system requirements:
 
 `RAM: 16 GB`
 
-`CPU: 2.0 GHz dual-core processor or better`
+`CPU: 2.0 GHz quad-core processor or better`
