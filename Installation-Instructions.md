@@ -7,6 +7,7 @@ For recommended system requirements see [[System Requirements]]
     -   OR [Versions for other
         OS](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/windows-install.html) +
         troubleshooting instructions
+    -   Newer versions of Amazon Corretto also work (tested with versions up to 24)
 -   Download qualianon-1.X.X.jar from
     -   For version=1.5.0 [Internal Github
         repo](https://github.com/pangaea-data-publisher/quali-anon/releases/tag/1.5.0)
