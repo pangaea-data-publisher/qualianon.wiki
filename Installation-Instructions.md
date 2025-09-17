@@ -6,7 +6,7 @@ For recommended system requirements see [[System Requirements]]
     -   Download qualianon-1.5.0.jar from [Public Github
         repo](https://github.com/pangaea-data-publisher/qualianon/releases)
         .
-    - launch Qualianon .jar with Corretto-17.0.8.8.1 JDK
+    - launch Qualianon .jar with Corretto-17.0.8.8.1 JDK, examples below.
 -   Place your .jar file to some folder with unrestricted system
     permissions. E.g.
     *C:\\Users\\`<YourUsername>`\\Documents\\Qualianon*.
