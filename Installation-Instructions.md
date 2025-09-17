@@ -1,24 +1,23 @@
 For recommended system requirements see [[System Requirements]]
 ### Versions 1.5.0 and above
 
--   Install Java17 JDK from amazon.
-    -   For [Windows x64
-        version](https://corretto.aws/downloads/latest/amazon-corretto-17-x64-windows-jdk.msi)
-    -   OR [Versions for other
-        OS](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/windows-install.html) +
-        troubleshooting instructions
-    -   Newer versions of Amazon Corretto also work (tested with versions up to 24)
--   Download qualianon-1.X.X.jar from
-    -   For version=1.5.0 [Internal Github
-        repo](https://github.com/pangaea-data-publisher/quali-anon/releases/tag/1.5.0)
-        , may request access from Tom Nicolai or Egor Gordeev .
-    -   For version\>=1.5.0 from [Public Github
+-   Install Java17 JDK from amazon, for now only Corretto-17.0.8.8.1 version is tested and recommended. 
+    -   Install JDK for your OS [list of installation files](https://github.com/corretto/corretto-17/releases/tag/17.0.8.8.1)
+    -   Download qualianon-1.5.0.jar from [Public Github
         repo](https://github.com/pangaea-data-publisher/qualianon/releases)
         .
 -   Place your .jar file to some folder with unrestricted system
     permissions. E.g.
     *C:\\Users\\`<YourUsername>`\\Documents\\Qualianon*.
     Optionally create Desktop shortcut
+- On MacOs you can use comand line to launch
+
+      $ java --version 
+
+   should be "OpenJDK Runtime Environment Corretto-17.0.8.8.1"
+
+      $ java -jar quali-anon-1.5.0.jar 
+   ignore the "unnamed module" warning
 
 ### Versions below 1.5.0
 -   Install Java8 JDK , Update 431 [from
